@@ -1,0 +1,201 @@
+/* Minimal WhatsApp-like chat styles - neutral, clean */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: #e5ddd5;
+  color: #303030;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* Name entry screen */
+#name-screen {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 1rem;
+}
+
+.name-box {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  width: 100%;
+  max-width: 320px;
+}
+
+.name-box h1 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 1.25rem;
+  color: #303030;
+}
+
+.name-box input {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+
+.name-box input:focus {
+  outline: none;
+  border-color: #9ec99e;
+}
+
+.name-box button {
+  width: 100%;
+  padding: 0.75rem;
+  background: #7cb87c;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.name-box button:hover {
+  background: #6ba86b;
+}
+
+/* Chat screen layout */
+#chat-screen {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background: #e5ddd5;
+}
+
+/* Top bar */
+.top-bar {
+  background: #f0f0f0;
+  padding: 0.875rem 1rem;
+  border-bottom: 1px solid #e0e0e0;
+  flex-shrink: 0;
+}
+
+.top-bar h2 {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #303030;
+}
+
+/* Scrollable message area */
+.messages-area {
+  flex: 1;
+  overflow-y: auto;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+}
+
+#messages {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+/* Message bubbles */
+.msg {
+  max-width: 75%;
+  padding: 0.5rem 0.75rem;
+  border-radius: 8px;
+  font-size: 0.9375rem;
+  line-height: 1.4;
+  word-wrap: break-word;
+}
+
+.msg-mine {
+  align-self: flex-end;
+  background: #dcf8c6;
+  color: #303030;
+}
+
+.msg-other {
+  align-self: flex-start;
+  background: #fff;
+  color: #303030;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.06);
+}
+
+.msg-meta {
+  font-size: 0.6875rem;
+  color: #6b6b6b;
+  margin-top: 0.25rem;
+}
+
+.msg-mine .msg-meta {
+  text-align: right;
+}
+
+/* System message */
+.msg-system {
+  align-self: center;
+  font-size: 0.8125rem;
+  color: #6b6b6b;
+  padding: 0.25rem 0.5rem;
+}
+
+/* Fixed bottom input */
+.input-area {
+  background: #f0f0f0;
+  padding: 0.75rem 1rem;
+  border-top: 1px solid #e0e0e0;
+  display: flex;
+  gap: 0.5rem;
+  flex-shrink: 0;
+}
+
+.input-area input {
+  flex: 1;
+  padding: 0.625rem 1rem;
+  border: 1px solid #e0e0e0;
+  border-radius: 20px;
+  font-size: 0.9375rem;
+}
+
+.input-area input:focus {
+  outline: none;
+  border-color: #9ec99e;
+}
+
+.input-area button {
+  padding: 0.625rem 1.25rem;
+  background: #7cb87c;
+  color: #fff;
+  border: none;
+  border-radius: 20px;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.input-area button:hover {
+  background: #6ba86b;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .msg {
+    max-width: 85%;
+  }
+
+  .name-box {
+    padding: 1.5rem;
+  }
+}

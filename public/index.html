@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chat</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Name entry screen -->
+  <div id="name-screen">
+    <div class="name-box">
+      <h1>Chat</h1>
+      <input type="text" id="name-input" placeholder="Enter your name" maxlength="32" autocomplete="off">
+      <button id="join-btn">Join</button>
+    </div>
+  </div>
+
+  <!-- Chat screen -->
+  <div id="chat-screen" class="hidden">
+    <header class="top-bar">
+      <h2>Chat</h2>
+    </header>
+
+    <main class="messages-area" id="messages-area">
+      <div id="messages"></div>
+    </main>
+
+    <footer class="input-area">
+      <input type="text" id="message-input" placeholder="Type a message..." maxlength="1000" autocomplete="off">
+      <button id="send-btn">Send</button>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
